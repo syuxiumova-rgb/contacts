@@ -30,8 +30,8 @@
         {
             this.components = new System.ComponentModel.Container();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.contactsDBDataSet = new contacts.ContactsDBDataSet();
             this.contactsBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.contactsDBDataSet = new contacts.ContactsDBDataSet();
             this.contactsTableAdapter = new contacts.ContactsDBDataSetTableAdapters.contactsTableAdapter();
             this.ddDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.nameDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -39,8 +39,8 @@
             this.emailDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.imgDataGridViewTextBoxColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.contactsDBDataSet)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.contactsBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.contactsDBDataSet)).BeginInit();
             this.SuspendLayout();
             // 
             // dataGridView1
@@ -61,15 +61,15 @@
             this.dataGridView1.Size = new System.Drawing.Size(606, 225);
             this.dataGridView1.TabIndex = 0;
             // 
-            // contactsDBDataSet
-            // 
-            this.contactsDBDataSet.DataSetName = "ContactsDBDataSet";
-            this.contactsDBDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
-            // 
             // contactsBindingSource
             // 
             this.contactsBindingSource.DataMember = "contacts";
             this.contactsBindingSource.DataSource = this.contactsDBDataSet;
+            // 
+            // contactsDBDataSet
+            // 
+            this.contactsDBDataSet.DataSetName = "ContactsDBDataSet";
+            this.contactsDBDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema;
             // 
             // contactsTableAdapter
             // 
@@ -81,7 +81,7 @@
             this.ddDataGridViewTextBoxColumn.HeaderText = "dd";
             this.ddDataGridViewTextBoxColumn.MinimumWidth = 6;
             this.ddDataGridViewTextBoxColumn.Name = "ddDataGridViewTextBoxColumn";
-            this.ddDataGridViewTextBoxColumn.Width = 125;
+            this.ddDataGridViewTextBoxColumn.Width = 120;
             // 
             // nameDataGridViewTextBoxColumn
             // 
@@ -125,8 +125,8 @@
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.contactsDBDataSet)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.contactsBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.contactsDBDataSet)).EndInit();
             this.ResumeLayout(false);
 
         }
