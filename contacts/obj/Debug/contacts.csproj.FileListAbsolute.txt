@@ -1,0 +1,11 @@
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\bin\Debug\ContactsDB.accdb
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\bin\Debug\contacts.exe.config
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\bin\Debug\contacts.exe
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\bin\Debug\contacts.pdb
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\obj\Debug\contacts.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\obj\Debug\contacts.Form1.resources
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\obj\Debug\contacts.Properties.Resources.resources
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\obj\Debug\contacts.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\obj\Debug\contacts.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\obj\Debug\contacts.exe
+C:\Users\Admin\Desktop\Projekt\contacts\contacts\obj\Debug\contacts.pdb
